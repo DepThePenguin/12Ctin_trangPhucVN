@@ -1,61 +1,49 @@
 body,
-html {
+html{
   background-color: #030405;
+  margin: 0;
+  padding: 0;
 }
 
-.nenVang {
+.nenVang{
   padding: 1em;
   background-color: #c39a55;
 }
-.nenTrang {
+
+.nenTrang{
   padding: 1em;
   background-color: rgba(255, 255, 255, 0.75);
 }
-.nenDoDam {
+
+.nenDoDam{
   padding: 1em;
   background-color: #2f1104;
 }
-.nenden {
-  padding: 1em;
 
+.nenden{
+  padding: 1em;
   background-image: linear-gradient(
     to top,
-
     rgba(3, 4, 5, 1),
     rgba(3, 4, 5, 0.3)
   );
 }
-h3 {
-  color: #990000;
-}
-.bia6CoGai {
-  background-image: url("../images/bia6CoGai.png");
-  background-repeat: no-repeat;
-  background-size: cover;
-  overflow: hidden;
-}
-.biaDangKy1 {
-  background-image: url("../images/aoDai1.png");
-  background-size: cover;
-  background-position: center;
-}
-.biaDangKy2 {
-  background-image: url("../images/aoDai6.png");
-  background-size: cover;
-  background-position: center;
-}
 
-.lichSu {
+.lichSu{
   background-color: rgba(172, 22, 17, 0.2);
   margin: 0px;
   padding: 1em;
 }
-.boxFadeDoDen a {
+
+.boxFadeDoDen a{
+  display: inline-block;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.95rem;
   font-weight: bold;
-  padding: 0.5em 3em;
+  padding: 0.6em 2.8em;
   background-image: linear-gradient(
     to right,
-
     rgba(159, 48, 44, 1),
     rgba(159, 48, 44, 0.9),
     rgba(3, 4, 5, 0.9)
@@ -63,12 +51,322 @@ h3 {
   border: solid rgba(159, 48, 44, 1) 3px;
   border-radius: 40px;
 }
-.boxFadeDoDen a:hover {
+
+.boxFadeDoDen a:hover{
   background-image: linear-gradient(
     to right,
-
+    rgba(159, 48, 44, 1),
     rgba(159, 48, 44, 1)
   );
   border: solid rgba(159, 48, 44, 1) 3px;
   font-weight: bold;
+}
+
+/*BÌA 1 NHA MẤY ÔNG*/
+.bia1{
+  width: 85%;
+  margin: 0 auto;
+}
+
+.bia1 table{
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 30px 10px;
+}
+
+.bia1 td{
+  vertical-align: top;
+  width: 33.33%;
+}
+
+.bia1 img{
+  width: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.bia1 tr:first-child td:nth-child(1) img{
+  height: 430px;
+  margin-top: 15px;
+}
+
+.bia1 tr:first-child td:nth-child(2) img{
+  height: 520px;
+}
+
+.bia1 tr:first-child td:nth-child(3) img{
+  height: 360px;
+}
+
+.bia1 h1.Kage{
+  color: #f4eedc;
+  font-size: 7.5rem;
+  font-weight: lighter;
+  margin: 50px 0 0 0;
+  text-align: left;
+  line-height: 1;
+}
+
+hr{
+  border: none;
+  border-top: 2px solid #ffffff;
+  width: 85%;
+  margin: 10px auto;
+}
+/*BÌA 2 NHA MẤY ÔNG*/
+.fuckBitchFont{
+  font-size: 2em;
+  text-align: left;
+  margin: 0px;
+  margin-top: -20px;
+  padding-left: 20px;
+}
+
+.bia2-1,
+.bia2-2{
+  width: 88%;
+  margin: 40px auto;
+  color: #ffffff;
+}
+
+.bia2-1 table,
+.bia2-2 table{
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 35px 15px;
+}
+
+.tieuDeLon{
+  text-align: center;
+}
+
+.tieuDeNho h3{
+  display: inline-block;
+  margin: 0 5px 10px 0;
+  font-size: 1.3rem;
+  font-weight: 400;
+}
+
+.tieuDeNho .ABeeZee{
+  color: #c39a55;
+  padding-left: -10px;
+}
+
+.tieuDeNho .Kage{
+  color: #888888;
+}
+
+.cardDangKy{
+  width: 30%;
+  vertical-align: bottom;
+  background-color: transparent;
+  border-radius: 8px;
+  overflow: hidden;
+  padding: 0;
+  position: relative;
+}
+
+.biaDangKy1{
+  background-image: url("../images/coGaiCamNon.png");
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.biaDangKy2{
+  background-image: url("../images/aoDai6.png");
+  background-size: cover;
+  background-position: center;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+.noiDungCard{
+  position: relative;
+  z-index: 2;
+  margin-top: 250px;
+  padding: 35px 25px 28px 25px;
+  background: linear-gradient(
+    to bottom,
+    rgba(3, 4, 5, 0.5) 50%,
+    rgba(3, 4, 5, 0.65) 100%,
+    rgba(3, 4, 5, 0.85) 50%
+  );
+}
+
+.noiDungCard h3{
+  color: #ffffff;
+  font-size: 1.4rem;
+  margin: 0 0 10px 0;
+  line-height: 1.3;
+}
+
+.noiDungCard p{
+  color: #cccccc;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+.boxNoiDungTrai,
+.boxNoiDungPhai{
+  width: 70%;
+  padding: 35px;
+  border-radius: 6px;
+}
+
+.boxNoiDungTrai{
+  vertical-align: top;
+  background: linear-gradient(
+    to right,
+    rgba(96, 96, 96, 0.55) -1%,
+    rgba(195, 154, 85, 0.75) 7%,
+    #c39a55 15%
+  );
+}
+
+.boxNoiDungPhai{
+  vertical-align: middle;
+  background: linear-gradient(
+    to right,
+    rgba(121, 121, 121, 0.55) -1%,
+    rgba(195, 154, 85, 0.75) 6%,
+    #c39a55 13%
+  );
+}
+
+.boxNoiDungTrai h2{
+  font-size: 5rem;
+  font-weight: 400;
+  margin: 0px;
+  line-height: 1.1;
+}
+
+.boxNoiDungTrai p,
+.boxNoiDungPhai p{
+  font-size: 1.1rem;
+  line-height: 1.65;
+  text-align: justify;
+  margin-bottom: 15px;
+}
+
+.bia2-lichSu{
+  width: 88%;
+  margin: 50px auto 30px auto;
+}
+
+.bia2-lichSu h3,
+.bia3-cauTao h3{
+  display: inline-block;
+  margin: 0 6px 14px 0;
+  font-size: 1.3rem;
+  font-weight: 400;
+}
+
+.bia2-lichSu .ABeeZee,
+.bia3-cauTao .ABeeZee{
+  color: #c39a55;
+}
+
+.bia2-lichSu .Kage,
+
+
+/*BÌA 3: 2 hộp cá*/
+
+.bia6CoGai{
+  width: 100%;
+  min-height: 520px;
+  background-image: url("../images/bia6CoGai.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.bia6CoGai p{
+  background-color: rgba(255, 255, 255, 0.78);
+  color: #111111;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  text-align: center;
+  margin: 0px;
+  padding: 10px 10%;
+}
+
+.bia6CoGai p:first-child{
+  padding-top: 24px;
+}
+
+.bia6CoGai p:last-child{
+  padding-bottom: 24px;
+}
+
+/*BÌA 4 skbidi cấu tạo*/
+.bia3-cauTao{
+  width: 88%;
+  margin: 45px auto 15px auto;
+  color: #ffffff;
+}
+
+.bia3-cauTao table{
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 30px 10px;
+}
+
+.bia3-cauTao td{
+  vertical-align: middle;
+}
+
+.bia3-cauTao td:first-child{
+  width: 46%;
+}
+
+.bia3-cauTao td:first-child p{
+  color: #f4f1ea;
+  font-size: 1.1rem;
+  line-height: 1.65;
+  text-align: left;
+  margin: 0;
+}
+
+.bia3-cauTao td:last-child{
+  width: 54%;
+  text-align: center;
+}
+
+.bia3-cauTao td:last-child img{
+  max-width: 100%;
+  max-height: 430px;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: inline-block;
+}
+
+.boxFadeDoDen.boxAoDai{
+  width: 88%;
+  margin: 15px auto 35px auto;
+  text-align: right;
+}
+
+.boxAoDai a{
+  display: inline-block;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+  padding: 0.65em 2.5em;
 }
