@@ -32,26 +32,3 @@ div {
   margin: 0;
   padding: 0;
 }
-.button1 {
-  font-size: 1em;
-  color: rgb(0, 0, 0);
-  font-weight: bolder;
-  padding: 0.5em 3em;
-  background-image: linear-gradient(
-    to right,
-    white,
-    hsl(169, 100%, 74%),
-    hsl(169, 100%, 74%),
-    hsl(169, 100%, 74%),
-    hsl(169, 100%, 74%),
-    white
-  );
-  border-radius: 20px;
-  border: 0px solid #f9ffd7;
-  margin: 0px;
-  text-align: center;
-}
-.button1:hover {
-  font-size: 1.2em;
-  opacity: 80%;
-}

@@ -1,5 +1,4 @@
 .header {
-  padding: 1em;
   background-image: linear-gradient(
     to bottom,
 
@@ -16,12 +15,7 @@
     #292e24
   );
 }
-.nenDo {
-  background-color: #9f302c;
-}
-.nenXanhReu {
-  background-color: #68745b;
-}
+
 form {
   background-color: #f9ffd7;
   font-weight: bold;
@@ -54,17 +48,6 @@ button {
   margin-top: 20px;
   background-color: rgb(246, 147, 42);
 }
-.nenlehoi {
-  width: 420px;
-  height: 750px;
-  background-image: url("../images/leHoi.png");
-  background-size: cover;
-  background-position: center;
-  border: 4px solid #9f302c;
-  border-radius: 20px;
-  vertical-align: bottom;
-  padding: 1em;
-}
 
 .nenlehoi h3 {
   margin: 0 0 8px 0;
@@ -77,32 +60,13 @@ button {
   line-height: 1.4;
 }
 
-.boxDoDen a {
-  font-weight: bold;
-  padding: 0.5em 3em;
-  background-image: linear-gradient(
-    to right,
-
-    #cf4a46
-  );
-  border: solid rgba(159, 48, 44, 0.9) 3px;
-  border-radius: 40px;
-}
-.boxDoDen a:hover {
-  background-image: linear-gradient(
-    to right,
-
-    rgba(3, 4, 5, 0.7)
-  );
-  border: solid rgba(159, 48, 44, 0.8) 3px;
-}
-
 .middle {
   text-align: center;
 }
 .khungVienTrang {
   border: 4px solid #f8f3e9;
   border-radius: 20px;
+  font-size: 1.1em;
 }
 .khung-chia-se {
   width: 100%;

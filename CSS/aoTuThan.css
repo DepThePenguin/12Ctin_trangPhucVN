@@ -1,40 +1,24 @@
 body {
   position: relative;
   margin: 0;
+  padding: 0;
 }
 
-.header {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  z-index: 1000;
-  background: transparent !important;
-  background-color: transparent !important;
-  background-image: none !important;
-}
-
-p, h3 {
+p,
+h3 {
   font-size: 1.2em;
 }
 
 .boxFadeDoXanh a {
   font-weight: bold;
   padding: 0.5em 2em;
-  background-image: linear-gradient(
-    to bottom,
-    #081d5c,
-    rgba(159, 48, 44, 0.9)
-  );
+  background-image: linear-gradient(to bottom, #081d5c, rgba(159, 48, 44, 0.9));
   border: solid rgba(159, 48, 44, 1) 3px;
   border-radius: 40px;
 }
 
 .boxFadeDoXanh a:hover {
-  background-image: linear-gradient(
-    to right,
-    rgba(159, 48, 44, 1)
-  );
+  background-image: linear-gradient(to right, rgba(159, 48, 44, 1));
   border: solid rgba(159, 48, 44, 1) 3px;
   font-weight: bold;
 }
@@ -47,18 +31,16 @@ p, h3 {
   color: rgb(158, 48, 48);
   white-space: nowrap;
 }
-
 .bia1 {
   margin-top: 0;
   width: auto;
-  padding: 30px 1em 1em 1em;
+  padding: 1em;
   background-image: url("../images/aoTuThanBia1.png");
   background-repeat: no-repeat;
   background-size: cover;
   overflow: hidden;
   text-align: center;
 }
-
 .bia2 {
   background-image: url("../images/aoTuThanBia2.png");
   background-repeat: no-repeat;
@@ -76,17 +58,6 @@ p, h3 {
 .bia3 {
   width: 55%;
   text-align: right;
-}
-
-.nenFadeDoVang {
-  padding: 1em;
-  background-image: linear-gradient(
-    to bottom,
-    rgba(159, 48, 44, 1),
-    rgba(159, 48, 44, 0.8),
-    rgba(195, 154, 85, 0.5),
-    rgba(195, 154, 85, 0.2)
-  );
 }
 
 h3 {
@@ -132,11 +103,11 @@ h3 {
 .tieuDeCauTao {
   display: block;
   font-weight: lighter;
-  width: 100%; 
+  width: 100%;
   text-align: center;
   font-size: 5em;
   letter-spacing: normal;
-  margin:0px;
+  margin: 0px;
   clip-path: none !important;
   opacity: 1 !important;
   transform: none !important;
@@ -181,7 +152,7 @@ h3 {
 
 .boxAoTuThan {
   text-align: right;
-  margin:10px;
+  margin: 10px;
 }
 
 .boxAoTuThan a {

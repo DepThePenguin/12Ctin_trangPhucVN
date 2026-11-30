@@ -1,27 +1,11 @@
-.nenCoGaiDoiNon {
-  padding: 1em;
-  background-image: url("../images/coGaiDoiNonDo.png");
-  background-repeat: no-repeat;
-  background-size: cover;
-}
-.nenCoGaiDoiNon p {
-  margin: 0;
-  padding: 0;
-}
 .veChungToi div {
-  padding: 1em;
+  padding: 4em 1em;
+
   background-color: #f9ffd7;
 }
 .khongxuongdong {
   white-space: nowrap;
   font-size: 48px;
-}
-.nenCoGaiKoDoiNonTC {
-  padding: 1em;
-  background-image: url("../images/coGaiKoDoiNonTC.png");
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center;
 }
 
 /* ================
@@ -56,11 +40,11 @@
   background-image: linear-gradient(
     to right,
 
-    rgba(159, 48, 44, 1),
-    rgba(159, 48, 44, 0.9),
+    rgba(159, 48, 44, 0.8),
+    rgba(159, 48, 44, 0.7),
     rgba(3, 4, 5, 0.9)
   );
-  border-radius: 333px;
+  border-radius: 50px;
   border: solid rgba(159, 48, 44, 1) 3px;
 }
 .boxFadeDoDen a:hover {
