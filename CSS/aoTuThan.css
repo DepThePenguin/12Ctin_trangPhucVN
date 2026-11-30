@@ -45,6 +45,7 @@ p, h3 {
   padding-bottom: 0px;
   letter-spacing: 10px;
   color: rgb(158, 48, 48);
+  white-space: nowrap;
 }
 
 .bia1 {
@@ -101,9 +102,10 @@ h3 {
 .yNghiaAoTuThan {
   font-weight: lighter;
   text-align: center;
-  font-size: 7.5em;
+  font-size: 6.5em;
   margin-bottom: 0px;
   margin-top: 80px;
+  white-space: nowrap;
 }
 
 .yNghiaNoiDungAoTuThan {
