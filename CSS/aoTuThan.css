@@ -49,6 +49,7 @@ p, h3 {
 
 .bia1 {
   margin-top: 0;
+  width: auto;
   padding: 30px 1em 1em 1em;
   background-image: url("../images/aoTuThanBia1.png");
   background-repeat: no-repeat;
