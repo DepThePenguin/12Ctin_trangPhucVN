@@ -210,3 +210,11 @@ h3 {
 .Latore {
   font-family: "Latore";
 }
+
+@font-face {
+  font-family: "Alata";
+  src: url("fonts/Alata-Regular.ttf");
+}
+.Alata {
+  font-family: "Alata";
+}
